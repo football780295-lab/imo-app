@@ -1,0 +1,23 @@
+
+{
+  "name": "Bondhu - মেয়েদের সাথে ভিডিও কল",
+  "short_name": "Bondhu",
+  "description": "বাংলাদেশের মেয়েদের সাথে কথা বলার সেরা চ্যাট অ্যাপ।",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2e88ff",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=192&h=192&auto=format&fit=crop",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=512&h=512&auto=format&fit=crop",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
